@@ -42,6 +42,10 @@ The initial genomic pilot did not establish a link between regulatory reach and 
 
 The roadmap defines experimental datasets, controls, falsification criteria, reproducibility milestones and a path from descriptive functional comparison to causal tests. It is a prospective program, not a claim of biological validation.
 
+## Functional inheritance: new research companion (28 November 2026)
+
+[Functional Inheritance Matrix v1.0](https://github.com/RandoSY/circuits-to-genomes/tree/main/research/functional-inheritance/v1.0) · [Integrated Paper 1 FIM candidate source](https://github.com/RandoSY/circuits-to-genomes/tree/main/papers/01-architectural-economy/source-v13-fim-draft). Trace critical functional roles and their implementation transitions across documented hardware generations, with explicit evidence grades, testable contracts and negative cases. The new source is based on C2G's documented v11; historical releases here are unchanged. No new experimental result is claimed.
+
 ## Read the paper
 
 - **[Version 9 PDF (current working preprint)](publication/Architectural_Economy_v9.pdf)** — 24-page, 47-reference revision integrating companion H3-M empirical feedback · [Version 9 revision record](publication/V9_MANIFEST.md)
