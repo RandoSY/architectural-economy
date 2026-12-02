@@ -11,6 +11,10 @@ Version 9.0 — 26 November 2026 — unreviewed working preprint (24 pages, 47 r
 
 > The enduring property of a complex system may reside not in the permanence of its components, but in the continuity of their coordination.
 
+## Explore Project Atlas
+
+[Circuits to Genomes research exhibition](https://randosy.github.io/project-atlas/atlas/circuits-to-genomes/) — related public exhibits, educational resources and research context. Visit the [Project Atlas homepage](https://randosy.github.io/project-atlas/atlas/) to explore the full open archive.
+
 ## Featured next investigation — Paper 2
 
 **[Download the original illustrated prospectus (PDF)](research/ai-biological-evolution/AI_as_a_Laboratory_for_Biological_Evolution_Research_Prospectus.pdf)** · [Searchable text](research/ai-biological-evolution/Prospectus_full_text.txt)
